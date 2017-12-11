@@ -1,5 +1,3 @@
-# Version map
-
 ## Version 1:
 
 1. Minimal registration with user/password assigned to a dash id.  
