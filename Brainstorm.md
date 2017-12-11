@@ -17,3 +17,4 @@ Looking for a tool to allow people to quickly setup all the meta-game or outside
   * management of who created game instance
   * who can be admin of game instance
   * who can view which pages
+* pagination by default on all dash views - probably included in administrate already
