@@ -13,7 +13,7 @@ Looking for a tool to allow people to quickly setup all the meta-game or outside
   * membership to game instance
   * logs activity 
   * changing of settings
-*  permissions - pundit
+* permissions - pundit
   * management of who created game instance
   * who can be admin of game instance
   * who can view which pages
