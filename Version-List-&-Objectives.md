@@ -18,6 +18,10 @@ B) Campaign management
 1. Should CRUD game_types
 1. Should CRUD organization_types
 
-##
+## Next Version 
+
+1. Quit campaign button
+1. Give up your campaign button
+1. Status of user / player active last
 
 
