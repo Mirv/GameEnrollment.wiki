@@ -11,4 +11,5 @@ All proposals to the [issues list](https://github.com/Mirv/game_enrollment/issue
 * [Version list - Map of feature roll out](https://github.com/Mirv/game_enrollment/wiki/Version-List-&-Objectives)
 * [My brainstorms which might or might not be features](https://github.com/Mirv/game_enrollment/wiki/Brainstorm)
 * [[Terminology]]
+* [[Requirements & Setup]]
 
