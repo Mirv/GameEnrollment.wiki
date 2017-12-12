@@ -23,5 +23,6 @@ B) Campaign management
 1. Quit campaign button
 1. Give up your campaign button
 1. Status of user / player active last
+1. Omni Auth
 
 
