@@ -15,7 +15,8 @@ Guides
 * http://guides.rubygems.org/make-your-own-gem/
 * http://guides.rubyonrails.org/plugins.html#generate-a-gemified-plugin
 * https://www.netguru.co/blog/creating-a-gem-a-step-by-step-tutorial
-* Pundit & Devise - https://code.tutsplus.com/tutorials/authorization-with-pundit--cms-28202
+* Pundit & Devise - [Link](https://code.tutsplus.com/tutorials/authorization-with-pundit--cms-28202)
+* Configuring scaffolds to customized configs automatically based on model vars - [Link](https://www.nopio.com/blog/creating-scaffold-generator-rails/)
 
 References
 
