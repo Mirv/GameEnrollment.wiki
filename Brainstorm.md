@@ -1,5 +1,7 @@
 Looking for a tool to allow people to quickly setup all the meta-game or outside interaction they need to get people playing their game.  Use as many reliable gems as possible, but remove the configuration needed for them.
 
+Use this process with gem making to generate the custom scaffolding necessary to configure views/controllers based on models - https://www.nopio.com/blog/creating-scaffold-generator-rails/
+
 * sign up process - devise gem
   * user / pass / email collection
   * user authorization
